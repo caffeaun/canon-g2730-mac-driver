@@ -1,0 +1,67 @@
+# Canon G2730 maintenance commands.
+#
+# Every entry is filled from a USB capture of the Windows utility:
+#   canon-util decode <capture.pcapng> --toml <op-key>
+# An empty `packets` list means "not captured yet": canon-util refuses to run it.
+# Never put guessed bytes here.
+
+[printer]
+# Substrings of the IEEE 1284 device ID MDL field this table is valid for.
+# The G2730 reports itself as "MDL:G2030 series" (USB 04a9:1106, firmware 1.010).
+models = ["G2030 series", "G2730"]
+
+[ops."nozzle-check"]
+source = ""
+packets = []
+
+[ops."clean.all"]
+source = ""
+packets = []
+
+[ops."clean.black"]
+source = ""
+packets = []
+
+[ops."clean.color"]
+source = ""
+packets = []
+
+[ops."deep-clean.all"]
+source = ""
+packets = []
+
+[ops."deep-clean.black"]
+source = ""
+packets = []
+
+[ops."deep-clean.color"]
+source = ""
+packets = []
+
+[ops."ink-flush.all"]
+source = ""
+packets = []
+
+[ops."ink-flush.black"]
+source = ""
+packets = []
+
+[ops."ink-flush.color"]
+source = ""
+packets = []
+
+[ops."align.auto"]
+source = ""
+packets = []
+
+[ops."align.manual-pattern"]
+source = ""
+packets = []
+
+[ops."bottom-plate-clean"]
+source = ""
+packets = []
+
+[ops."roller-clean"]
+source = ""
+packets = []

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cmd xmlns:ivec="http://www.canon.com/ns/cmd/2008/07/common/" xmlns:vcn="http://www.canon.com/ns/cmd/2008/07/canon/">
+<ivec:contents>
+<ivec:operation>GetStatusResponse</ivec:operation>
+<ivec:param_set servicetype="device">
+<ivec:response>OK</ivec:response>
+<ivec:response_detail/>
+<vcn:printer_setup/>
+<vcn:eid>
+<vcn:url_id>00</vcn:url_id>
+<vcn:redirect_url>
+<![CDATA[http://rs.ciggws.net/rd.cgi?FNC=RUI_EID2&RES=6&DEV=G2030+series&CNM_SEP=0&mdl=G2030+series&low=0&out=0&almostfull=0&full=0&ac=0&srcmdl=6&resid=Other&hriid=13&snma=NTU2YzJmZDc=.-UKLTYzRR-fBCQsG5YLr7ScYUHInGc4WPFoAqspb000=&wsrv=-1&inkmdl1=%3CPGBK%3E&inkmdl2=%3CC%3E&inkmdl3=%3CM%3E&inkmdl4=%3CY%3E]]>
+</vcn:redirect_url>
+</vcn:eid>
+<ivec:network_interface>
+</ivec:network_interface>
+<vcn:total_paper_num physicalinputbin="inputbin_p1">2266</vcn:total_paper_num>
+<vcn:head_replacement_count color="Black">1</vcn:head_replacement_count>
+<vcn:head_replacement_count color="Color">1</vcn:head_replacement_count>
+</ivec:param_set>
+</ivec:contents>
+</cmd>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cmd xmlns:ivec="http://www.canon.com/ns/cmd/2008/07/common/" xmlns:vcn="http://www.canon.com/ns/cmd/2008/07/canon/">
+<ivec:contents>
+<ivec:operation>GetCapabilityResponse</ivec:operation>
+<ivec:param_set servicetype="maintenance">
+<ivec:response>OK</ivec:response>
+<ivec:response_detail/>
+<ivec:username/>
+<ivec:computername/>
+<ivec:job_description/>
+<ivec:datetime/>
+<vcn:host_environment>windows,mac,linux,windows_mobile,ios,android,other</vcn:host_environment>
+<ivec:Cleaning>
+<ivec:type value="regular">
+<ivec:inkgroup>all,group1,group2</ivec:inkgroup>
+</ivec:type>
+<ivec:type value="deep">
+<ivec:inkgroup>all,group1</ivec:inkgroup>
+</ivec:type>
+<ivec:type value="choke">
+<ivec:inkgroup>all,group1,group2</ivec:inkgroup>
+</ivec:type>
+</ivec:Cleaning>
+<ivec:RollerCleaning>
+<ivec:type value="roller">
+<ivec:inputbin>inputbin_p1</ivec:inputbin>
+<ivec:papersize>iso_a4_210x297mm,na_letter_8.5x11in</ivec:papersize>
+<ivec:papertype>stationery</ivec:papertype>
+<ivec:papernum papersize="iso_a4_210x297mm">3</ivec:papernum>
+<ivec:papernum papersize="na_letter_8.5x11in">3</ivec:papernum>
+</ivec:type>
+<ivec:type value="platen">
+<ivec:inputbin>inputbin_p1</ivec:inputbin>
+<ivec:papersize>iso_a4_210x297mm,na_letter_8.5x11in</ivec:papersize>
+<ivec:papertype>stationery</ivec:papertype>
+</ivec:type>
+</ivec:RollerCleaning>
+<ivec:TestPrint>
+<ivec:type value="nozzle_check">
+<ivec:inputbin>inputbin_p1</ivec:inputbin>
+<ivec:papersize>iso_a4_210x297mm,na_letter_8.5x11in</ivec:papersize>
+<ivec:papertype>stationery</ivec:papertype>
+<ivec:papernum papersize="iso_a4_210x297mm">1</ivec:papernum>
+<ivec:papernum papersize="na_letter_8.5x11in">1</ivec:papernum>
+</ivec:type>
+<ivec:type value="manual_registration">
+<ivec:inputbin>inputbin_p1</ivec:inputbin>
+<ivec:papersize>iso_a4_210x297mm,na_letter_8.5x11in</ivec:papersize>
+<ivec:papertype>stationery</ivec:papertype>
+<ivec:papernum papersize="iso_a4_210x297mm">3</ivec:papernum>
+<ivec:papernum papersize="na_letter_8.5x11in">3</ivec:papernum>
+<ivec:id/>
+<ivec:required_param>id</ivec:required_param>
+<ivec:optional_param/>
+</ivec:type>
+<ivec:type value="half_auto_registration">
+<ivec:inputbin>inputbin_p1</ivec:inputbin>
+<ivec:papersize>iso_a4_210x297mm,na_letter_8.5x11in</ivec:papersize>
+<ivec:papertype>stationery</ivec:papertype>
+<ivec:papernum papersize="iso_a4_210x297mm">1</ivec:papernum>
+<ivec:papernum papersize="na_letter_8.5x11in">1</ivec:papernum>
+</ivec:type>
+<ivec:type value="regi_check">
+<ivec:inputbin>inputbin_p1</ivec:inputbin>
+<ivec:papersize>iso_a4_210x297mm,na_letter_8.5x11in</ivec:papersize>
+<ivec:papertype>stationery</ivec:papertype>
+<ivec:papernum papersize="iso_a4_210x297mm">1</ivec:papernum>
+<ivec:papernum papersize="na_letter_8.5x11in">1</ivec:papernum>
+</ivec:type>
+</ivec:TestPrint>
+</ivec:param_set>
+</ivec:contents>
+</cmd>

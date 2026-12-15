@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cmd xmlns:ivec="http://www.canon.com/ns/cmd/2008/07/common/" xmlns:vcn="http://www.canon.com/ns/cmd/2008/07/canon/">
+<ivec:contents>
+<ivec:operation>GetCapabilityResponse</ivec:operation>
+<ivec:param_set servicetype="device">
+<ivec:response>OK</ivec:response>
+<ivec:response_detail/>
+<ivec:manufacturer>CANON</ivec:manufacturer>
+<ivec:model>G2030 series</ivec:model>
+<ivec:serialnumber>ABC123</ivec:serialnumber>
+<ivec:service>print,maintenance,pli</ivec:service>
+<ivec:product_serialnumber>XXXX00000</ivec:product_serialnumber>
+<ivec:firmver>1.010</ivec:firmver>
+<vcn:pdr>6</vcn:pdr>
+<vcn:hri>13</vcn:hri>
+<ivec:function_info>
+<vcn:remote_ui>
+<vcn:backtoapplication/>
+<vcn:guide>
+<vcn:item>certification</vcn:item>
+</vcn:guide>
+<vcn:pagelink page="maintenance">
+<![CDATA[index.html?page=PAGE_UTIL]]>
+</vcn:pagelink>
+<vcn:pagelink page="downloadcertificate">
+<![CDATA[index.html?page=PAGE_CERT]]>
+</vcn:pagelink>
+<vcn:pagelink page="printerstatus">
+<![CDATA[index.html?page=PAGE_INFO]]>
+</vcn:pagelink>
+<vcn:pagelink page="inkinfo_smartpc">
+<![CDATA[inkinfo.html]]>
+</vcn:pagelink>
+<vcn:showable_webview/>
+</vcn:remote_ui>
+<vcn:bininfo_settable/>
+</ivec:function_info>
+<ivec:datetime/>
+<ivec:autopoweron>ON,OFF</ivec:autopoweron>
+<ivec:autopoweroff>
+<ivec:mode>ON,OFF</ivec:mode>
+<ivec:time>15,30,60,120,240</ivec:time>
+</ivec:autopoweroff>
+<ivec:silentmode>
+<ivec:mode>ON,OFF,time</ivec:mode>
+<ivec:starttime/>
+<ivec:endtime/>
+</ivec:silentmode>
+<ivec:papergap>auto,wide</ivec:papergap>
+<ivec:drylevel>1,2,3,4,5</ivec:drylevel>
+<ivec:setregistration id="1">
+<ivec:item sign="A">-5:5</ivec:item>
+<ivec:item sign="B">-5:5</ivec:item>
+<ivec:item sign="C">-5:5</ivec:item>
+</ivec:setregistration>
+<ivec:setregistration id="2">
+<ivec:item sign="D">-5:5</ivec:item>
+<ivec:item sign="E">-5:5</ivec:item>
+<ivec:item sign="F">-5:5</ivec:item>
+<ivec:item sign="G">-5:5</ivec:item>
+<ivec:item sign="H">-5:5</ivec:item>
+<ivec:item sign="I">-5:5</ivec:item>
+<ivec:item sign="J">-5:5</ivec:item>
+<ivec:item sign="K">-5:5</ivec:item>
+<ivec:item sign="L">-5:5</ivec:item>
+<ivec:item sign="M">-5:5</ivec:item>
+</ivec:setregistration>
+<ivec:setregistration id="3">
+<ivec:item sign="N">-2:2</ivec:item>
+<ivec:item sign="O">-2:2</ivec:item>
+<ivec:item sign="P">-4:4</ivec:item>
+<ivec:item sign="Q">-4:4</ivec:item>
+<ivec:item sign="R">-4:4</ivec:item>
+<ivec:item sign="S">-2:2</ivec:item>
+<ivec:item sign="T">-2:2</ivec:item>
+</ivec:setregistration>
+<ivec:ink_detect>ON,OFF</ivec:ink_detect>
+<vcn:ResetCounter>
+<vcn:type id="ink">
+<vcn:resetink>all,BK,C,M,Y</vcn:resetink>
+<vcn:resetink value="100">all,BK,C,M,Y</vcn:resetink>
+<vcn:resetink value="50">all,BK,C,M,Y</vcn:resetink>
+</vcn:type>
+</vcn:ResetCounter>
+<vcn:questionnaire_state>notanswer,answer,reject</vcn:questionnaire_state>
+<vcn:host_application_id>0000:9999</vcn:host_application_id>
+<vcn:printer_setup/>
+<vcn:SetConfigurationWithoutStartJob>
+<vcn:host_application_id>0000:9999</vcn:host_application_id>
+<vcn:printer_setup/>
+</vcn:SetConfigurationWithoutStartJob>
+</ivec:param_set>
+</ivec:contents>
+</cmd>

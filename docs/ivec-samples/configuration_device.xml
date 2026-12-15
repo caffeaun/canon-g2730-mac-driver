@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cmd xmlns:ivec="http://www.canon.com/ns/cmd/2008/07/common/" xmlns:vcn="http://www.canon.com/ns/cmd/2008/07/canon/">
+<ivec:contents>
+<ivec:operation>GetConfigurationResponse</ivec:operation>
+<ivec:param_set servicetype="device">
+<ivec:response>OK</ivec:response>
+<ivec:response_detail/>
+<ivec:datetime/>
+<ivec:autopoweron>OFF</ivec:autopoweron>
+<ivec:autopoweroff>
+<ivec:mode>ON</ivec:mode>
+<ivec:time>240</ivec:time>
+</ivec:autopoweroff>
+<ivec:silentmode>
+<ivec:mode>OFF</ivec:mode>
+<ivec:starttime>2100</ivec:starttime>
+<ivec:endtime>0700</ivec:endtime>
+</ivec:silentmode>
+<ivec:papergap>auto</ivec:papergap>
+<ivec:drylevel>3</ivec:drylevel>
+<ivec:setregistration id="1">
+<ivec:item sign="A">0</ivec:item>
+<ivec:item sign="B">0</ivec:item>
+<ivec:item sign="C">0</ivec:item>
+</ivec:setregistration>
+<ivec:setregistration id="2">
+<ivec:item sign="D">0</ivec:item>
+<ivec:item sign="E">0</ivec:item>
+<ivec:item sign="F">0</ivec:item>
+<ivec:item sign="G">0</ivec:item>
+<ivec:item sign="H">0</ivec:item>
+<ivec:item sign="I">0</ivec:item>
+<ivec:item sign="J">-1</ivec:item>
+<ivec:item sign="K">0</ivec:item>
+<ivec:item sign="L">0</ivec:item>
+<ivec:item sign="M">0</ivec:item>
+</ivec:setregistration>
+<ivec:setregistration id="3">
+<ivec:item sign="N">0</ivec:item>
+<ivec:item sign="O">0</ivec:item>
+<ivec:item sign="P">0</ivec:item>
+<ivec:item sign="Q">0</ivec:item>
+<ivec:item sign="R">0</ivec:item>
+<ivec:item sign="S">0</ivec:item>
+<ivec:item sign="T">0</ivec:item>
+</ivec:setregistration>
+<ivec:ink_detect>OFF</ivec:ink_detect>
+<vcn:questionnaire_state>notanswer</vcn:questionnaire_state>
+<vcn:host_application_id>0000</vcn:host_application_id>
+</ivec:param_set>
+</ivec:contents>
+</cmd>
