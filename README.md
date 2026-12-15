@@ -50,12 +50,43 @@ models unless you pass `--force`.
 
 ## Install
 
+### Download the executable
+
+The [latest release](https://github.com/caffeaun/canon-g2730-mac-driver/releases/latest)
+has a universal binary for Apple silicon and Intel Macs.
+
+```sh
+curl -LO https://github.com/caffeaun/canon-g2730-mac-driver/releases/latest/download/canon-util-0.1.0-macos-universal.tar.gz
+tar -xzf canon-util-0.1.0-macos-universal.tar.gz
+xattr -d com.apple.quarantine canon-util 2>/dev/null || true
+sudo mv canon-util /usr/local/bin/
+canon-util --version
+```
+
+The binary has an ad-hoc signature and is not notarized. If you download it
+with a browser, macOS blocks it the first time. The `xattr` command above
+removes the block. You can also right-click the file in Finder and choose
+**Open**.
+
+To check the download, compare its SHA-256 with the `.sha256` file in the
+release:
+
+```sh
+shasum -a 256 canon-util-0.1.0-macos-universal.tar.gz
+```
+
+### Build from source
+
 ```sh
 git clone https://github.com/caffeaun/canon-g2730-mac-driver.git
 cd canon-g2730-mac-driver
 cargo build --release
-cp target/release/canon-util /usr/local/bin/   # optional
+sudo cp target/release/canon-util /usr/local/bin/   # optional
 ```
+
+`scripts/build-release.sh` builds the universal binary and the release archive
+in `dist/`. It needs both macOS targets:
+`rustup target add aarch64-apple-darwin x86_64-apple-darwin`.
 
 ## Usage
 
@@ -238,6 +269,7 @@ cargo clippy --all-targets
 | `src/capture.rs` | USBPcap capture decoder |
 | `commands/g2730.toml` | Model list, and command bytes for captured operations |
 | `docs/ivec-samples/` | Real IVEC replies from a G2730 |
+| `scripts/build-release.sh` | Builds the universal release binary and archive |
 | `TODO.md` | Progress, findings and open items |
 
 ### Adding the missing operations

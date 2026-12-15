@@ -81,13 +81,17 @@ comes from a USB capture of the Windows utility, stored in `commands/g2730.toml`
 
 ## Phase 6 — Optional
 - [ ] Menu-bar app on top of the same core
-- [ ] Signed/notarized release build
+- [x] Universal (arm64 + x86_64) release binary, ad-hoc signed, built by scripts/build-release.sh with path remapping (no local paths in the binary)
+- [ ] Developer ID signing + notarization (needs an Apple Developer account)
+- [ ] Test the x86_64 slice on an Intel Mac or with Rosetta (not installed here)
 
 ## Out of scope
 - Ink absorber reset (error 5B00) — needs Canon Service Tool / service mode
 - Per-single-colour flush (C/M/Y share one head — hardware limit)
 
 ## Log
+- 2026-12-15: Release v0.1.0: universal binary attached to GitHub release. First build leaked /Users/<name>/ build paths (152 strings) — fixed with --remap-path-prefix before upload.
+- 2026-12-15: Published: https://github.com/caffeaun/canon-g2730-mac-driver (public, MIT). Real serials replaced with fakes (ABC123 / XXXX00000) before publishing.
 - 2026-12-15: NOZZLE CHECK FIXED. Full Canon sequence (StartJob w/ job_description + host_environment=mac, SetJobConfiguration maintenance w/ datetime, TestPrint, EndJob; jobID 00000002) → all OK, pattern printed perfectly (user: "perfect"). The minimal StartJob made the printer feed a blank page. All maintenance ops (clean, ink-flush, nozzle-check) now use the full sequence via one runner. Earlier the printer did report a real MediaJam (1300) between successful commands — cleared by user.
 - 2026-12-15: The "jam" shown by the fallback was a queued OLD status: right after, `settings` worked and `status` said idle. Fallback now reads up to 10 docs, keeps the newest, and labels it "may be out of date". Printer idle, settings read live OK.
 - 2026-12-15: Built `status` (live IVEC, falls back to unsolicited status read, then CUPS), `settings`, `watch`. Found the printer refusing all writes (bulk OUT timeout) while answering reads: status notready / MediaJam / support code 1300 (paper jam at output). That is probably also what paused job 784. Exchange now retries a write after reading pending replies.
